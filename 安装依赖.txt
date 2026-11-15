@@ -1,0 +1,1 @@
+pip install -i https://mirrors.tuna.tsinghua.edu.cn/pypi/web/simple watchdog requests webdav4 flask pywin32 winshell
